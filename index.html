@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bowthorpe Klintworth — B2B Engineering, Agentic Audits &amp; Compliance Tools</title>
-  <meta name="description" content="Independent software engineer building zero-dependency MCP servers, EU AI Act Article 50 transparency audits, and Shopify Agentic JSON-LD fixes." />
+  <title>Bowthorpe Klintworth — Shopify JSON-LD, EU AI Act Art. 50 &amp; Zero-Dep MCP Engineering</title>
+  <meta name="description" content="Independent software engineer delivering fixed-scope Shopify Liquid JSON-LD fixes, EU AI Act Article 50 deployer kits, and zero-dependency Node.js MCP servers." />
   <style>
     :root {
       --bg: #0b1120;
@@ -24,18 +24,19 @@
       line-height: 1.6;
     }
     .wrap { max-width: 960px; margin: 0 auto; padding: 40px 20px 64px; }
-    header { margin-bottom: 36px; border-bottom: 1px solid var(--border); padding-bottom: 24px; }
+    header { margin-bottom: 32px; border-bottom: 1px solid var(--border); padding-bottom: 24px; }
     h1 { font-size: 1.9rem; margin: 0 0 10px; line-height: 1.25; }
-    .sub { color: var(--muted); font-size: 1rem; margin: 0 0 16px; }
+    .sub { color: var(--muted); font-size: 1rem; margin: 0 0 16px; max-width: 780px; }
     .badges { display: flex; flex-wrap: wrap; gap: 10px; }
     .badge {
       font-size: 0.85rem; padding: 5px 12px; border-radius: 999px;
       border: 1px solid var(--border); background: var(--card); color: var(--accent);
       text-decoration: none;
     }
+    .badge.primary { border-color: rgba(52, 211, 153, 0.5); color: var(--accent2); font-weight: 600; }
     .badge:hover { border-color: var(--accent); }
     h2 { font-size: 1.25rem; margin: 32px 0 14px; color: #f8fafc; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
     .card {
       background: var(--card); border: 1px solid var(--border); border-radius: 12px;
       padding: 20px; display: flex; flex-direction: column; justify-content: space-between;
@@ -49,24 +50,27 @@
       font-weight: 600; font-size: 0.88rem; cursor: pointer;
     }
     .cta-link:hover { background: rgba(56, 189, 248, 0.24); }
-    .intake {
-      margin-top: 34px; background: linear-gradient(135deg, #111a2e, #0f2136);
-      border: 1px solid #2b4469; border-radius: 14px; padding: 24px;
+    .intake-card {
+      background: linear-gradient(135deg, #111a2e, #0f2136);
+      border: 1px solid #2b4469; border-radius: 14px; padding: 22px;
+      display: flex; flex-direction: column; justify-content: space-between;
     }
-    .intake h2 { margin-top: 0; }
-    .row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .intake-card h3 { margin: 0 0 8px; font-size: 1.1rem; color: #fff; }
+    .intake-card p { margin: 0 0 12px; font-size: 0.9rem; color: var(--muted); }
+    .terms { font-size: 0.84rem; color: #cbd5e1; margin-bottom: 12px; }
+    .row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
     button.btn {
-      padding: 10px 16px; border-radius: 8px; border: 1px solid var(--accent2);
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--accent2);
       background: rgba(52, 211, 153, 0.14); color: var(--accent2);
-      font-weight: 600; font-size: 0.9rem; cursor: pointer;
+      font-weight: 600; font-size: 0.86rem; cursor: pointer;
     }
     button.btn:hover { background: rgba(52, 211, 153, 0.25); }
     pre {
       background: #070b14; border: 1px solid var(--border); border-radius: 8px;
-      padding: 12px; font-size: 0.83rem; overflow-x: auto; color: #cbd5e1;
-      margin: 14px 0 0;
+      padding: 12px; font-size: 0.8rem; overflow-x: auto; color: #cbd5e1;
+      margin: 12px 0 0; white-space: pre-wrap;
     }
-    .status { font-size: 0.85rem; color: var(--accent2); margin-top: 8px; min-height: 1.2em; }
+    .status { font-size: 0.85rem; color: var(--accent2); margin-top: 10px; min-height: 1.2em; }
     footer { margin-top: 40px; font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 18px; }
   </style>
 </head>
@@ -74,30 +78,39 @@
   <div class="wrap">
     <header>
       <h1>Bowthorpe Klintworth</h1>
-      <p class="sub">Independent Software Engineer — Zero-Dependency MCP Servers, EU AI Act Art. 50 Compliance &amp; Shopify Agentic Schema Fixes.</p>
+      <p class="sub">
+        Independent Software Engineer &mdash; Fixed-scope Shopify Liquid JSON-LD remediation (agency overflow &amp; DTC stores),
+        EU AI Act Article 50 deployer kits, and zero-dependency Node.js MCP servers.
+      </p>
       <div class="badges">
-        <a class="badge" href="https://github.com/klintworthbowthorpe">GitHub</a>
+        <a class="badge primary" href="https://github.com/klintworthbowthorpe">GitHub Engineer Profile &amp; Code</a>
         <a class="badge" href="https://dev.to/bowthorpe_klintworth_d639">Dev.to</a>
         <a class="badge" href="https://mastodon.social/@klintworthbowthorpe">Mastodon</a>
         <a class="badge" href="https://bsky.app/profile/klintworth02.bsky.social">Bluesky</a>
       </div>
     </header>
 
-    <h2>Free Browser-Based Self-Checkers (Zero-Upload)</h2>
+    <h2>Free Browser-Based Self-Checkers (100% Client-Side, Zero Upload)</h2>
     <div class="grid">
       <div class="card">
         <div>
-          <h3>Shopify Agentic Storefronts &amp; JSON-LD Audit</h3>
-          <p>Verify SKU completeness, duplicate Product/ProductGroup JSON-LD blocks, brand mapping, and policy endpoints for AI shopping agents.</p>
+          <h3>Shopify JSON-LD &amp; Agency Overflow Audit</h3>
+          <p>Check duplicate Product/ProductGroup schema blocks, variant SKU vs. GTIN mismatches, missing return/shipping JSON-LD, and policy endpoints.</p>
         </div>
-        <a class="cta-link" href="https://klintworthbowthorpe.github.io/shopify-agentic-audit/">Open Shopify Audit Tool &rarr;</a>
+        <div class="row">
+          <a class="cta-link" href="https://klintworthbowthorpe.github.io/shopify-agentic-audit/">Open Shopify Checker &rarr;</a>
+          <a class="badge" href="https://github.com/klintworthbowthorpe/shopify-agentic-audit">Source Code</a>
+        </div>
       </div>
       <div class="card">
         <div>
-          <h3>EU AI Act Article 50 Readiness Check</h3>
-          <p>Check synthetic media provenance, C2PA metadata, and chatbot transparency disclosures against EU AI Act Article 50 obligations.</p>
+          <h3>EU AI Act Article 50 Deployer Readiness</h3>
+          <p>Updated for the Dec 2, 2026 transition close &amp; Feb 2, 2027 watermarking deadline: C2PA provenance, Annex I AI icons, and audio-start disclaimers.</p>
         </div>
-        <a class="cta-link" href="https://klintworthbowthorpe.github.io/eu-ai-act-art50-audit/">Open Art. 50 Checker &rarr;</a>
+        <div class="row">
+          <a class="cta-link" href="https://klintworthbowthorpe.github.io/eu-ai-act-art50-audit/">Open Art. 50 Checker &rarr;</a>
+          <a class="badge" href="https://github.com/klintworthbowthorpe/eu-ai-act-art50-audit">Source Code</a>
+        </div>
       </div>
     </div>
 
@@ -106,41 +119,64 @@
       <div class="card">
         <div>
           <h3>siliconflow-multimodal-mcp</h3>
-          <p>Zero-dependency Node.js (&ge;20) MCP server covering SiliconFlow Global &amp; CN multimodal REST APIs (6 tools, unit-tested).</p>
+          <p>Zero-dependency Node.js (&ge;20) ESM MCP server covering SiliconFlow Global &amp; CN multimodal REST APIs (6 tools, mock-HTTP E2E tested).</p>
         </div>
         <a class="cta-link" href="https://github.com/klintworthbowthorpe/siliconflow-multimodal-mcp">View Repository &rarr;</a>
       </div>
       <div class="card">
         <div>
           <h3>akool-rest-v3-mcp</h3>
-          <p>Zero-dependency Node.js (&ge;20) MCP server for Akool REST OpenAPI v3 workflows (5 tools, unit-tested).</p>
+          <p>Zero-dependency Node.js (&ge;20) ESM MCP server for Akool REST OpenAPI v3 workflows (5 tools, mock-HTTP E2E tested).</p>
         </div>
         <a class="cta-link" href="https://github.com/klintworthbowthorpe/akool-rest-v3-mcp">View Repository &rarr;</a>
       </div>
     </div>
 
-    <section class="intake">
-      <h2>Request a Free 24-Hour Flagship Fix Specimen</h2>
-      <p style="margin:0;color:var(--muted);font-size:0.94rem;">
-        Send one public storefront URL, API docs link, or redacted check requirement. Within 24 hours you receive a reproducible bug report and working drop-in patch—before paying anything.
-      </p>
-      <div class="row">
-        <a class="cta-link" href="https://tally.so/r/aO6Q1b" target="_blank" rel="noopener">Request Free 24h Diagnostic (15s Form) &rarr;</a>
-        <button class="btn" type="button" onclick="copyText('klintworthbowthorpe@gmail.com', 'Email copied: klintworthbowthorpe@gmail.com')">Copy Email Address</button>
-        <button class="btn" type="button" onclick="copyText(document.getElementById('tpl').innerText, 'Inquiry template copied!')">Copy Inquiry Template</button>
-      </div>
-      <div class="status" id="copyStatus"></div>
-      <pre id="tpl">Quick form (15s, no login): https://tally.so/r/aO6Q1b
-Or email: klintworthbowthorpe@gmail.com
-Subject: Free 24h Audit Specimen Request
+    <h2>Direct Engineering Intake (No Form Wall, No Uploads)</h2>
+    <div class="grid">
+      <section class="intake-card">
+        <div>
+          <h3>Track A: Shopify Liquid JSON-LD &amp; Agency Overflow</h3>
+          <p>Send one public product URL. Get a reproducible schema conflict diff before committing to a patch.</p>
+          <div class="terms">Fixed scope: $500 single-store Liquid patch &middot; $750 full catalog &amp; attribution kit &middot; 50% kickoff / 50% on verified validation &middot; 7-day warranty.</div>
+        </div>
+        <div>
+          <div class="row">
+            <a class="cta-link" href="mailto:klintworthbowthorpe@gmail.com?subject=Shopify%20JSON-LD%20Patch%20Inquiry&amp;body=Public%20Product%20URL%3A%20https%3A%2F%2F%0AIssue%20(duplicate%20schema%20%2F%20GTIN%20%2F%20agency%20overflow)%3A%20">Email 1 Product URL &rarr;</a>
+            <button class="btn" type="button" onclick="copyText(document.getElementById('tplShopify').innerText, 'Shopify 2-line template copied!')">Copy 2-Line Template</button>
+          </div>
+          <pre id="tplShopify">To: klintworthbowthorpe@gmail.com
+Subject: Shopify JSON-LD Patch Inquiry
+Public Product URL: https://...
+Issue (duplicate schema / GTIN / agency overflow):</pre>
+        </div>
+      </section>
 
-Target URL / API Docs: https://...
-Focus: [ ] Shopify JSON-LD / SKU  [ ] EU AI Act Art. 50  [ ] Custom Zero-Dep MCP / Automation
-Notes:</pre>
-    </section>
+      <section class="intake-card">
+        <div>
+          <h3>Track B: EU AI Act Art. 50 Deployer Kit</h3>
+          <p>For agencies, localization studios, and SaaS deploying synthetic video, voice, or chatbots to EEA/UK users.</p>
+          <div class="terms">Fixed scope: $650 flat (C2PA wrapper + EU-geo Annex I badge / audio preamble + legal evidence pack) &middot; 50% kickoff / 50% on delivery &middot; 7-day warranty.</div>
+        </div>
+        <div>
+          <div class="row">
+            <a class="cta-link" href="mailto:klintworthbowthorpe@gmail.com?subject=EU%20AI%20Act%20Art.%2050%20Deployer%20Kit&amp;body=Public%20App%20or%20Media%20URL%3A%20https%3A%2F%2F%0AModality%20(video%20%2F%20voice%20%2F%20chatbot)%3A%20">Email 1 Public URL &rarr;</a>
+            <button class="btn" type="button" onclick="copyText(document.getElementById('tplArt50').innerText, 'Art. 50 2-line template copied!')">Copy 2-Line Template</button>
+          </div>
+          <pre id="tplArt50">To: klintworthbowthorpe@gmail.com
+Subject: EU AI Act Art. 50 Deployer Kit
+Public App / Media URL: https://...
+Modality (video / voice / chatbot):</pre>
+        </div>
+      </section>
+    </div>
+    <div class="status" id="copyStatus"></div>
 
     <footer>
-      Contact: <a href="mailto:klintworthbowthorpe@gmail.com" style="color:var(--accent);">klintworthbowthorpe@gmail.com</a> &middot; All diagnostic pages run client-side without external tracking.
+      Operated by Bowthorpe Klintworth (Independent Software Engineer) &middot; Contact:
+      <a href="mailto:klintworthbowthorpe@gmail.com" style="color:var(--accent);">klintworthbowthorpe@gmail.com</a>
+      &middot; GitHub: <a href="https://github.com/klintworthbowthorpe" style="color:var(--accent);">github.com/klintworthbowthorpe</a>
+      &middot; Privacy &amp; Non-Retention: All self-checkers execute 100% client-side with zero cookies, zero tracking scripts, zero file uploads, and zero URL retention.
     </footer>
   </div>
   <script>
@@ -149,10 +185,10 @@ Notes:</pre>
         navigator.clipboard.writeText(txt).then(function() {
           document.getElementById('copyStatus').textContent = msg;
         }).catch(function() {
-          document.getElementById('copyStatus').textContent = 'Copy manually from above: ' + txt;
+          document.getElementById('copyStatus').textContent = 'Copy manually from the box above.';
         });
       } else {
-        document.getElementById('copyStatus').textContent = 'Copy manually: klintworthbowthorpe@gmail.com';
+        document.getElementById('copyStatus').textContent = 'Copy manually from the box above.';
       }
     }
   </script>
